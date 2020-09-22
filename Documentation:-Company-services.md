@@ -31,7 +31,7 @@ Once the service is approved, it will be available on the Company's page.
 ## Gathering leads
 You can include links in the description that lead to your landing pages. 
 
-Also, every service gets the Lead button "I'm interested" available to Open Exchange members. When an OEX member is logged in, he/she can click this button and his/her contacts will be shared with the company marked with the related service.
+In addition, each service has a "I'M INTERESTED" button available to all Open Exchange members. When an OEX member is logged in, he/she can click this button, and his/her contacts will be shared with the company marked with the related service.
 <img width="800" alt="Screenshot 2020-09-21 at 16 28 18" src="https://user-images.githubusercontent.com/2781759/93772806-f2768880-fc27-11ea-9ca9-738d6e64ae83.png">
 
 Note: One member can do this only once.
