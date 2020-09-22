@@ -1,33 +1,45 @@
 # Company's services listing
 You can publish on Open Exchange the services your company provides.
-Through this you can let the ecosystem know what services your company provides and gather leads from the listing.
- See the example:
-<img width="1074" alt="Screenshot 2020-09-21 at 16 12 23" src="https://user-images.githubusercontent.com/2781759/93770754-4d5ab080-fc25-11ea-9eca-e3bb810b5cf4.png">
+
+Through this, you can let the InterSystems ecosystem know what services your company provides and gather leads from the listing.
+See example below:
+<img width="800" alt="Screenshot 2020-09-21 at 16 12 23" src="https://user-images.githubusercontent.com/2781759/93770754-4d5ab080-fc25-11ea-9eca-e3bb810b5cf4.png">
 
 ## Creating services
-Open your company's profile and click on a services tab:
-<img width="1069" alt="Screenshot 2020-09-21 at 16 16 28" src="https://user-images.githubusercontent.com/2781759/93771177-d376f700-fc25-11ea-830d-2739f351fa07.png">
-Click **New Service** to add a new one.
-Pick the type of service. Currently, we have 3 types of services: implementation, consulting, training.
-<img width="755" alt="Screenshot 2020-09-21 at 16 17 43" src="https://user-images.githubusercontent.com/2781759/93771484-3b2d4200-fc26-11ea-9914-1faa3a609ab4.png">
-Select InterSystems products you provide the service for:
-<img width="756" alt="Screenshot 2020-09-21 at 16 21 29" src="https://user-images.githubusercontent.com/2781759/93771694-87788200-fc26-11ea-8384-939f414321a2.png">
+1. Open your Company's profile and click on the SERVICES tab:
+<img width="800" alt="Screenshot 2020-09-21 at 16 16 28" src="https://user-images.githubusercontent.com/2781759/93771177-d376f700-fc25-11ea-830d-2739f351fa07.png">
 
-Add the description, which supports Markdown, so you are able to format text and add hyperlinks.
-Save the draft service once you are good with the description.
+2. Click the "New Service" button to add a new one.
+
+Select the type of service. Currently, we have 3 types of services: implementation, consulting, training.
+<img width="800" alt="Screenshot 2020-09-21 at 16 17 43" src="https://user-images.githubusercontent.com/2781759/93771484-3b2d4200-fc26-11ea-9914-1faa3a609ab4.png">
+
+3. Select InterSystems products you provide the service for:
+<img width="800" alt="Screenshot 2020-09-21 at 16 21 29" src="https://user-images.githubusercontent.com/2781759/93771694-87788200-fc26-11ea-8384-939f414321a2.png">
+
+4. Add a description, that supports Markdown, so you are able to format text and add hyperlinks.
+
+5. Save the draft service once you are good with the description.
+
 ## Publishing services
-The saved draft service is not published yet. You can edit or delete the draft. When you decide to publish it click "Send for approval" button on the service you want to publish:
-<img width="1071" alt="Screenshot 2020-09-21 at 16 24 36" src="https://user-images.githubusercontent.com/2781759/93772146-2604e300-fc27-11ea-97b4-738203f4de59.png">
-Once the service is approved it will be available on the company's page.
+The saved draft of the service is not published yet. You are able to edit or delete the draft. When you decide to publish it, click the "Send for approval" button on the service you want to publish:
+
+<img width="800" alt="Screenshot 2020-09-21 at 16 24 36" src="https://user-images.githubusercontent.com/2781759/93772146-2604e300-fc27-11ea-97b4-738203f4de59.png">
+
+Once the service is approved, it will be available on the Company's page.
+
 ## Gathering leads
-You can include links in the description which lead to your landing pages. Also, every service gets the Lead button "I'm interested", available to Open Exchange members. When OEX member is logged he/she can click the button and his/her contacts will be shared with the company marked with the related service.
-<img width="1061" alt="Screenshot 2020-09-21 at 16 28 18" src="https://user-images.githubusercontent.com/2781759/93772806-f2768880-fc27-11ea-9ca9-738d6e64ae83.png">
-One member can do this only once.
+You can include links in the description that lead to your landing pages. 
+
+Also, every service gets the Lead button "I'm interested" available to Open Exchange members. When an OEX member is logged in, he/she can click this button and his/her contacts will be shared with the company marked with the related service.
+<img width="800" alt="Screenshot 2020-09-21 at 16 28 18" src="https://user-images.githubusercontent.com/2781759/93772806-f2768880-fc27-11ea-9ca9-738d6e64ae83.png">
+
+Note: One member can do this only once.
+
 ## Unpublish services
-You can unpublish the service if your company no longer provides it.
-
-Hope you like the new feature!
-If you have any questions/suggestions [please submit the issue](https://github.com/intersystems-community/openexchange/issues)!
- 
+You are able to unpublish the service if your company no longer provides it.
 
 
+Want more? 
+
+If you have any questions/suggestions, please [submit an issue here](https://github.com/intersystems-community/openexchange/issues).
