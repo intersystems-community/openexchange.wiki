@@ -1,7 +1,7 @@
 You can list applications, solutions, tools on behalf of the company.
 Examples: [George James Software](https://openexchange.intersystems.com/company/George-James-Software), [SP-ARM](https://openexchange.intersystems.com/company/SP-ARM), [CaretDev](https://openexchange.intersystems.com/company/CaretDev?tab=solutions), [Logistica Planning](https://openexchange.intersystems.com/company/LOGISTICA-PLANNING).
 
-** How to publish an application on Company's profile **
+## How to publish an application on Company's profile
 First, you need to have the application published on Open Exchange, learn more.
 
 Open Company's profile from the menu:
