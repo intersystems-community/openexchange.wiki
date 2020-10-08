@@ -26,7 +26,9 @@ And send it for approval once you are good to publish the profile.
 
 Once approved the Company's profile will be available in the [Companies](https://openexchange.intersystems.com/companies) section of Open Exchange.
 
-Read more on how to publish the [Company's Services](https://openexchange.intersystems.com/markdown?url=assets%2Fdoc%2Fservices.md) and Solutions.
+## What's Next
+
+Publish [Company's Services](https://openexchange.intersystems.com/markdown?url=assets%2Fdoc%2Fservices.md) and [Solutions](https://github.com/intersystems-community/openexchange/wiki/Company's-Applications).
 
 
 
