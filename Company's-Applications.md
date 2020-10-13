@@ -1,3 +1,4 @@
+# Company's Applications
 You can list applications, solutions, tools on behalf of the company.
 Examples: [George James Software](https://openexchange.intersystems.com/company/George-James-Software), [SP-ARM](https://openexchange.intersystems.com/company/SP-ARM), [CaretDev](https://openexchange.intersystems.com/company/CaretDev?tab=solutions), [Logistica Planning](https://openexchange.intersystems.com/company/LOGISTICA-PLANNING).
 
