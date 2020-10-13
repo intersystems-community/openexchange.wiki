@@ -1,4 +1,4 @@
-# Company profile on Open Exchange
+# Company Profile
 A Company can be listed on Open Exchange to represent services and/or applications related to InterSystems technology.
 
 Check [Companies](https://openexchange.intersystems.com/companies) and [Services](https://openexchange.intersystems.com/companies?sort=d.desc&svcCats=Implementation,Consulting) listings.
