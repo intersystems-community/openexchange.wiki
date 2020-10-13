@@ -1,4 +1,4 @@
-## How to make changes to a published application?
+# Making Changes to a Published Application
 
 If you want to make changes to your application, e.g. name, description or image, you need to do the following:
 1. Open the application page and click the "Edit" button in the Settings menu:
