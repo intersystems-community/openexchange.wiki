@@ -1,5 +1,12 @@
 # Publishing an Application on Open Exchange
 You can publish your own or Company's application on Open Exchange and it will be listed in an [Applications Gallery](https://openexchange.intersystems.com/).
+The publishing process is a set of following steps:
+1. Register on Open Excahnge
+2. Create the application description
+3. Submit the application for approval
+4. Done!
+Please find below the detailed description.
+
 To publish an application first you need to sign in to Open Exchange. You can do this using your [Developer Community](https://community.intersystems.com/) account or [create a new account here](https://login.intersystems.com/login/SSO.UI.Register.cls?referrer=https%3A//community.intersystems.com/).
 Once signed in open the applications section in a profile menu:
 <img width="463" alt="Screenshot 2020-10-17 at 13 11 00" src="https://user-images.githubusercontent.com/2781759/96334568-72064480-107a-11eb-8ba0-130ae99eac4c.png">
@@ -20,9 +27,11 @@ And you can feel all the fields manually of course:
 ### Name
 This the name of your application. It should be unique amongst Open Exchange applications.
 ### Download URL
-The URL where the application could be downloaded
+The URL where the application could be downloaded. It will be converted to a Download button on your application's page:
+<img width="304" alt="Screenshot 2020-10-17 at 14 27 56" src="https://user-images.githubusercontent.com/2781759/96335978-04abe100-1085-11eb-8f35-e9150baa40de.png">
+
 ### Licence URL
-Place here an URL which describes the license available for any interactions with your application. The majority of Open Source application consider a [MIT License](https://opensource.org/licenses/MIT), but you are not limited by it. Commercial applications can provide different types and forms of licensing, provide a link where these terms could be observed.
+Place here an URL that describes the license available for any interactions with your application. The majority of Open Source developers consider a [MIT License](https://opensource.org/licenses/MIT), but you are not limited by it. Commercial applications can provide different types and forms of licensing, provide a link where these terms could be observed.
 ### Category
 You can pick one category to which your application belongs from the following:
 * Analytics
@@ -46,6 +55,7 @@ This is the description that will appear on application tiles in [the gallery](h
 
 ## More fields
 <img width="948" alt="Screenshot 2020-10-17 at 14 06 08" src="https://user-images.githubusercontent.com/2781759/96335522-ea243880-1081-11eb-8a1f-e2c09cb32c74.png">
+
 ### A long description
 This is what you see on the page of any application. [Example.](https://openexchange.intersystems.com/package/npm-iris)
 If your application is on GitHub you can just use GitHub README.md of this repository - manage it with this checkbox:
@@ -65,9 +75,23 @@ Link to the application's online documentation if any.
 ### Support URL
 Link to the page where you can submit a support ticket.
 
+## Saving the draft of the application
+You can check how your application's page looks like and Save the draft if you are good.
+<img width="482" alt="Screenshot 2020-10-17 at 14 30 31" src="https://user-images.githubusercontent.com/2781759/96336016-53597b00-1085-11eb-8178-dcd17c36bb43.png">
+
+## Changing the icon of an application
+You can customise the icon/logo of your application while it is in a draft mode. Use the application's edit menu option:
+<img width="964" alt="Screenshot 2020-10-17 at 14 34 40" src="https://user-images.githubusercontent.com/2781759/96336134-16da4f00-1086-11eb-94ed-d0313ebd27e4.png">
 
 
+## Submitting the application for approval
+Once you are happy with how your application's page looks like you can submit the draft for approval.
+<img width="412" alt="Screenshot 2020-10-17 at 14 37 39" src="https://user-images.githubusercontent.com/2781759/96336171-67ea4300-1086-11eb-9ab4-590245be2364.png">
 
-
-
+You'll be questioned about the version of the first release and the release notes, please fill it in and click the Send button.
+<img width="665" alt="Screenshot 2020-10-17 at 14 38 09" src="https://user-images.githubusercontent.com/2781759/96336192-8e0fe300-1086-11eb-94a4-6310317ee719.png">
+After that wait until the approval notification from the Open Exchange team by email and see your application published in the [Applications Gallery](https://openexchange.intersystems.com/).
+## What's Next
+Once your application is published you can submit new releases, learn more.
+If you want to make changes to the description of the application you need to edit it, make changes, and send for approval again. Learn more.
 
