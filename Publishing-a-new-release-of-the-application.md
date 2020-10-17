@@ -1,0 +1,14 @@
+# Application Releases
+Releases of the application can be found in the Releases section on the Application's page. 
+## Publishing a new release
+You can publish release notes of your application on Open Exchange. This will cause the following:
+* The release notes will be published on your page in the Release section and in the News of Open Exchange.
+* If the application has the ZPM package a new package will be published in ZPM Open Registry.
+* All the subscribers will get the notification.
+
+## How to publish a new release
+1. Open the Releases section of your application.
+![](https://openexchange.intersystems.com/assets/doc/newapp/1.jpg)
+2. Click on the “Create a New Release” button and provide the new version number and release notes. Release notes support the Markdown script. We enforce SemVer for versioning.
+3. Check the Preview of the new release. If everything looks good, click on the “Publish the Release” button. The release will be published in the News section and an email notification will be sent to your subscribers.
+https://openexchange.intersystems.com/assets/doc/newapp/2.jpg
