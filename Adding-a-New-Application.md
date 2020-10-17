@@ -5,13 +5,42 @@ Once signed in open the applications section in a profile menu:
 <img width="463" alt="Screenshot 2020-10-17 at 13 11 00" src="https://user-images.githubusercontent.com/2781759/96334568-72064480-107a-11eb-8ba0-130ae99eac4c.png">
 Then click on Add Application button:
 <img width="236" alt="Screenshot 2020-10-17 at 13 14 13" src="https://user-images.githubusercontent.com/2781759/96334593-a974f100-107a-11eb-831d-f2448cff4e13.png">
-## Setting up the application: importing data from GitHub
+## Setting up an application: importing data from GitHub
 If your application has the public repository on GitHub you can import the majority of fiellds automatically from Github.
-Just place the URL of your repository in Github URL field:
+Place the URL of your repository in Github URL field:
 <img width="478" alt="Screenshot 2020-10-17 at 13 21 07" src="https://user-images.githubusercontent.com/2781759/96334745-b0e8ca00-107b-11eb-87b3-521d487575e1.png">
 
 And the data from the GitHub repo will be imported automatically:
 ![oex-url](https://user-images.githubusercontent.com/2781759/96334831-5bf98380-107c-11eb-97e6-bcef8ea4abdc.gif)
+
+You need to choose the category and select InterSystems Products supported and you good to submit for approval.
+## Setting up an application manually
+And you can feel all the fields manually of course:
+<img width="949" alt="Screenshot 2020-10-17 at 13 34 14" src="https://user-images.githubusercontent.com/2781759/96334987-7b44e080-107d-11eb-8da7-bb875efbe003.png">
+** Name **
+This the name of your application. It should be unique amongst Open Exchange applications.
+** Download URL **
+The URL where the application could be downloaded
+** Licence URL **
+Place here an URL which describes the license available for any interactions with your application. The majority of Open Source application consider a [MIT License](https://opensource.org/licenses/MIT), but you are not limited by it. Commercial applications can provide different types and forms of licensing, provide a link where these terms could be observed.
+** Category **
+You can pick one category to which your application belongs from the following:
+* Analytics
+* Development Environment
+* Framework
+* Interoperability
+* Solution
+* Technology Example
+** InterSystems Technology **
+Please choose InterSystems product or/and technology your solution or tool works with:
+<img width="524" alt="Screenshot 2020-10-17 at 13 43 48" src="https://user-images.githubusercontent.com/2781759/96335124-cca19f80-107e-11eb-96fc-1246e219ec09.png">
+
+
+
+
+
+
+
 
 
 
