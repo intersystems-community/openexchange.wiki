@@ -37,13 +37,13 @@ Please choose InterSystems product or/and technology your solution or tool works
 ### Industry
 Select the industry(s) to witch your solution implies:
 <img width="508" alt="Screenshot 2020-10-17 at 13 51 37" src="https://user-images.githubusercontent.com/2781759/96335226-e394c180-107f-11eb-81bb-310469368623.png">
-
-
-
-
-
-
-
+### Package manager checkbox
+Check it on if you plan to submit your application to the ZPM Package Manager. 
+<img width="467" alt="Screenshot 2020-10-17 at 13 55 46" src="https://user-images.githubusercontent.com/2781759/96335309-864d4000-1080-11eb-9310-d1075b8a7d6e.png">
+[Learn more here](https://community.intersystems.com/post/objectscript-package-auto-publishing-now-available-open-exchange)
+### Short description
+This is the description that will appear on application tiles in [the gallery](https://openexchange.intersystems.com/).
+<img width="709" alt="Screenshot 2020-10-17 at 14 02 54" src="https://user-images.githubusercontent.com/2781759/96335491-a92c2400-1081-11eb-90da-afe0d0652660.png">
 
 
 
