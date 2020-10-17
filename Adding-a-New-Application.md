@@ -17,7 +17,7 @@ You need to choose the category and select InterSystems Products supported and y
 ## Setting up an application manually
 And you can feel all the fields manually of course:
 <img width="949" alt="Screenshot 2020-10-17 at 13 34 14" src="https://user-images.githubusercontent.com/2781759/96334987-7b44e080-107d-11eb-8da7-bb875efbe003.png">
-** Name **
+**Name**
 This the name of your application. It should be unique amongst Open Exchange applications.
 ** Download URL **
 The URL where the application could be downloaded
