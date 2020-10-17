@@ -17,13 +17,13 @@ You need to choose the category and select InterSystems Products supported and y
 ## Setting up an application manually
 And you can feel all the fields manually of course:
 <img width="949" alt="Screenshot 2020-10-17 at 13 34 14" src="https://user-images.githubusercontent.com/2781759/96334987-7b44e080-107d-11eb-8da7-bb875efbe003.png">
-**Name**
+### Name
 This the name of your application. It should be unique amongst Open Exchange applications.
-** Download URL **
+### Download URL
 The URL where the application could be downloaded
-** Licence URL **
+### Licence URL
 Place here an URL which describes the license available for any interactions with your application. The majority of Open Source application consider a [MIT License](https://opensource.org/licenses/MIT), but you are not limited by it. Commercial applications can provide different types and forms of licensing, provide a link where these terms could be observed.
-** Category **
+### Category
 You can pick one category to which your application belongs from the following:
 * Analytics
 * Development Environment
@@ -31,9 +31,13 @@ You can pick one category to which your application belongs from the following:
 * Interoperability
 * Solution
 * Technology Example
-** InterSystems Technology **
+### InterSystems Technology
 Please choose InterSystems product or/and technology your solution or tool works with:
 <img width="524" alt="Screenshot 2020-10-17 at 13 43 48" src="https://user-images.githubusercontent.com/2781759/96335124-cca19f80-107e-11eb-96fc-1246e219ec09.png">
+### Industry
+Select the industry(s) to witch your solution implies:
+<img width="508" alt="Screenshot 2020-10-17 at 13 51 37" src="https://user-images.githubusercontent.com/2781759/96335226-e394c180-107f-11eb-81bb-310469368623.png">
+
 
 
 
