@@ -38,12 +38,35 @@ Please choose InterSystems product or/and technology your solution or tool works
 Select the industry(s) to witch your solution implies:
 <img width="508" alt="Screenshot 2020-10-17 at 13 51 37" src="https://user-images.githubusercontent.com/2781759/96335226-e394c180-107f-11eb-81bb-310469368623.png">
 ### Package manager checkbox
-Check it on if you plan to submit your application to the ZPM Package Manager. 
+Check it on if you plan to submit your application to the ZPM Package Manager. [Learn more here](https://community.intersystems.com/post/objectscript-package-auto-publishing-now-available-open-exchange)
 <img width="467" alt="Screenshot 2020-10-17 at 13 55 46" src="https://user-images.githubusercontent.com/2781759/96335309-864d4000-1080-11eb-9310-d1075b8a7d6e.png">
-[Learn more here](https://community.intersystems.com/post/objectscript-package-auto-publishing-now-available-open-exchange)
 ### Short description
 This is the description that will appear on application tiles in [the gallery](https://openexchange.intersystems.com/).
 <img width="709" alt="Screenshot 2020-10-17 at 14 02 54" src="https://user-images.githubusercontent.com/2781759/96335491-a92c2400-1081-11eb-90da-afe0d0652660.png">
+
+## More fields
+<img width="948" alt="Screenshot 2020-10-17 at 14 06 08" src="https://user-images.githubusercontent.com/2781759/96335522-ea243880-1081-11eb-8a1f-e2c09cb32c74.png">
+### A long description
+This is what you see on the page of any application. [Example.](https://openexchange.intersystems.com/package/npm-iris)
+If your application is on GitHub you can just use GitHub README.md of this repository - manage it with this checkbox:
+<img width="951" alt="Screenshot 2020-10-17 at 14 11 43" src="https://user-images.githubusercontent.com/2781759/96335624-b4cc1a80-1082-11eb-95bf-120cb624153e.png">
+
+A long description supports markdown notation so you can use rich text format and insert screenshots and videos e.g. from YouTube.
+### Tags
+Tags is a mandatory field. Place here a comma-separated list of tags that relate to your solution, tags will form virtual categories for the applications. E.g. [SQL](https://openexchange.intersystems.com/tag/sql), [JSON](https://openexchange.intersystems.com/tag/json).
+
+### Community Article URL
+Place the article where you announce the application or invite to discuss it's features or the newest release details - this will be converted into the clickable Discuss button on the application's page.
+<img width="314" alt="Screenshot 2020-10-17 at 14 20 46" src="https://user-images.githubusercontent.com/2781759/96335830-02955280-1084-11eb-8380-aac29735cdce.png">
+### YouTube URL
+Place a link to a YouTube video that describes your application - the video will be embedded into your application's page, [example](https://openexchange.intersystems.com/package/BridgeWorks-VDM).
+### Documentation URL
+Link to the application's online documentation if any.
+### Support URL
+Link to the page where you can submit a support ticket.
+
+
+
 
 
 
