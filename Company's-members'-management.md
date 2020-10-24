@@ -19,7 +19,9 @@ There is a button to copy token in a clipboard and a **New Token** button to gen
 This Token could be shared with members of the Company by any communication channel (email, messenger, etc): this proves that members of the company know each other and there is an intention to join the Company.
 
 Having the token Open Exchange member can join the company on his OEX profile page:
+
 <img width="214" alt="Screenshot 2020-10-24 at 18 31 25" src="https://user-images.githubusercontent.com/2781759/97085617-32fe6300-1627-11eb-9804-b7d12848f6f9.png">
+
 And then enter a Token and click Join:
 <img width="1217" alt="Screenshot 2020-10-24 at 18 31 18" src="https://user-images.githubusercontent.com/2781759/97085653-66d98880-1627-11eb-8f3e-f7d71bc25b59.png">
 **Note!**
