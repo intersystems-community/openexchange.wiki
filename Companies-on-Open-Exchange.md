@@ -23,7 +23,7 @@ Upload company's logo:
 <img width="1200" alt="Screenshot 2020-10-08 at 12 08 07" src="https://user-images.githubusercontent.com/2781759/95438464-feb85080-095e-11eb-89f4-72edbac6e79f.png">
 
 And send it for approval once you are good to publish the profile.
-<img width="1232" alt="Screenshot 2020-10-08 at 12 04 24" src="https://user-images.githubusercontent.com/2781759/95438072-789c0a00-095e-11eb-9c2b-856786698d6a.png">
+<img width="1198" alt="Screenshot 2020-10-25 at 12 23 07" src="https://user-images.githubusercontent.com/2781759/97103362-f11ffc00-16bc-11eb-81bc-193056447179.png">
 
 Once approved the Company's profile will be available in the [Companies](https://openexchange.intersystems.com/companies) section of Open Exchange.
 
