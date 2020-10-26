@@ -30,6 +30,7 @@ Once approved the Company's profile will be available in the [Companies](https:/
 ## What's Next
 
 Get your Company's [Services](https://openexchange.intersystems.com/markdown?url=assets%2Fdoc%2Fservices.md) and [Solutions](https://github.com/intersystems-community/openexchange/wiki/Company's-Applications) published
+Manage [Company's members](https://github.com/intersystems-community/openexchange/wiki/Company's-members'-management)
 
 
 
